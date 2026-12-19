@@ -1,5 +1,7 @@
 # Muse Video 2 beceri paketi
 
+Bu paketi artık [AI-Skill-Packs koleksiyonunda](https://github.com/DDYapayZeka/AI-Skill-Packs/tree/main/muse-video-2) bulabilirsiniz. Aşağıdaki indirme bağlantısı da çalışmaya devam ediyor.
+
 [Orijinal ZIP dosyasını indir](https://github.com/DDYapayZeka/muse-video-2-skill-pack/releases/latest/download/agent-skills-muse-video-2.zip)
 
 Bu paket Higgsfield tarafından hazırlandı ve Derine Dalıyoruz videosundaki iş akışını denemek isteyenler için paylaşılıyor.
