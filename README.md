@@ -1,3 +1,5 @@
+**Türkçe** · [English](README.en.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md) · [हिन्दी](README.hi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+
 # Muse Video 2 beceri paketi
 
 Bu paketi artık [AI-Skill-Packs koleksiyonunda](https://github.com/DDYapayZeka/AI-Skill-Packs/tree/main/muse-video-2) bulabilirsiniz. Aşağıdaki indirme bağlantısı da çalışmaya devam ediyor.
